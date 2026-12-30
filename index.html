@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Doctors Surgicals | Surgical and medical supplies, Tripunithura</title>
+  <meta name="description" content="Surgical instruments, diagnostic devices, dressings, adult care and mobility aids from Doctors Surgicals, Tripunithura, Ernakulam.">
+  <!-- Prototype with sample prices: remove this line when real prices are in -->
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0b5d57">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <p class="notice" id="notice" hidden>Preview site: prices and stock are samples, and photos are illustrative.</p>
+
+  <header class="top">
+    <div class="wrap top__row">
+      <a class="brand" href="./"><img src="assets/img/favicon.svg" alt="" width="36" height="36"><span>Doctors Surgicals<small>Tripunithura, Ernakulam</small></span></a>
+      <button class="btn" id="openList" type="button">My list <span id="count">0</span></button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="intro">
+      <h1>Surgical and medical supplies for clinics and homes</h1>
+      <p>Find what you need, add it to your list, and send the list to us on WhatsApp.</p>
+      <label class="search"><span class="sr">Search products</span>
+        <input id="q" type="search" placeholder="Search: BP monitor, gloves, diaper…" autocomplete="off"></label>
+    </section>
+
+    <nav class="cats" id="cats" aria-label="Categories"></nav>
+    <div class="bar">
+      <p id="status" role="status"></p>
+      <label>Sort <select id="sort">
+        <option value="">By category</option><option value="low">Price: low to high</option>
+        <option value="high">Price: high to low</option><option value="name">Name</option></select></label>
+    </div>
+    <div id="products"></div>
+  </main>
+
+  <footer class="foot"><div class="wrap">
+    <p><strong>Doctors Surgicals</strong><br>Tripunithura, Ernakulam, Kerala</p>
+    <p id="contact"></p>
+    <p><a href="credits.html">Photo credits</a><br><a href="https://vkpindustries.com">VKP Industries</a></p>
+  </div></footer>
+
+  <dialog id="list" aria-labelledby="listTitle">
+    <div class="list__head"><h2 id="listTitle">My list</h2><button type="button" class="plain" id="closeList">Close</button></div>
+    <div id="listItems"></div>
+    <div class="list__foot" id="listFoot">
+      <p class="total"><span>Estimated total</span><strong id="total"></strong></p>
+      <a class="btn btn--wide" id="send" target="_blank" rel="noopener">Send on WhatsApp</a>
+      <button type="button" class="plain" id="clear">Clear list</button>
+    </div>
+  </dialog>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
