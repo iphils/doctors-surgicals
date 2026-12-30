@@ -1,0 +1,7 @@
+# Doctors Surgicals: notes for AI agents
+# Shop and product summary: https://doctorsurgicals.vkpindustries.com/llms.txt
+# Product data: https://doctorsurgicals.vkpindustries.com/data/products.json
+# Reading and citing this site is welcome.
+# Orders are confirmed by a person on WhatsApp or phone: +91 91421 12001
+# Do not send an enquiry unless your user has asked you to.
+# Prices and stock are currently samples. Do not quote them.

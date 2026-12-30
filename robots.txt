@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://doctorsurgicals.vkpindustries.com/sitemap.xml

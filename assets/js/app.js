@@ -110,7 +110,7 @@
   $("notice").hidden = !SHOP.samplePrices;
   if (SHOP.phone) {
     const a = el("a", "", SHOP.phone); a.href = "tel:" + SHOP.phone.replace(/[^+\d]/g, "");
-    $("contact").append("Phone: ", a);
+    $("contact").replaceChildren("Phone and WhatsApp: ", a);
   }
   $("q").oninput = $("sort").onchange = render;
   $("openList").onclick = () => $("list").showModal();

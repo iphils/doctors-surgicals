@@ -9,10 +9,13 @@ Static catalogue for https://doctorsurgicals.vkpindustries.com, hosted on GitHub
 3. Run `uv run tools/build.py`. It checks the sheet and writes `data/products.json`.
 4. Commit and push. The site updates in a minute or two.
 
+The build also writes the static product list and structured data in `index.html`, plus `llms.txt`,
+`agents.txt`, `robots.txt` and `sitemap.xml`. Don't edit those by hand.
+
 ## Going live with real prices
 
-- `assets/js/config.js`: set the WhatsApp number and phone, and `samplePrices: false`.
-- `index.html`: remove the `noindex` line so Google can list the site.
+Set `samplePrices: false` in `assets/js/config.js` and run the build. That removes the preview banner and
+the `noindex` tag, and adds prices to the structured data and `llms.txt`.
 
 Preview locally: `python3 -m http.server 8000`
 

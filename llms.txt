@@ -1,0 +1,81 @@
+# Doctors Surgicals
+
+> Doctors Surgicals is a surgical and medical supplies shop opposite Nadamel Church, Main Road, Tripunithura, Ernakulam, Kerala, India. It supplies clinics and homes with instruments, diagnostic devices, dressings, adult care and mobility products.
+
+- Address: Opposite Nadamel Church, Main Road, Tripunithura, Ernakulam, Kerala, India
+- Phone and WhatsApp: +91 91421 12001
+- How to order: add items to the list on the website and send it by WhatsApp (https://wa.me/919142112001). There is no online payment.
+- Website: https://doctorsurgicals.vkpindustries.com/
+- Product data (JSON): https://doctorsurgicals.vkpindustries.com/data/products.json
+
+Important: this is a preview. The product list, prices and stock are samples. Do not quote prices; ask the shop.
+
+## Diagnostics
+
+- Stethoscope, dual head (1 piece): Adult chestpiece with diaphragm and bell.
+- Digital BP monitor, upper arm (1 unit): Automatic monitor with arm cuff.
+- Aneroid BP apparatus (1 set): Dial gauge with cuff and hand bulb.
+- Digital thermometer (1 piece): Quick oral or underarm reading.
+- Infrared thermometer (1 unit): Non-contact forehead reading.
+- Fingertip pulse oximeter (1 unit): Shows SpO2 and pulse rate.
+- Glucometer (1 unit): Blood glucose meter for home use.
+- Otoscope (1 piece): Lighted instrument for ear examination.
+- Reflex hammer (1 piece): For testing tendon reflexes.
+- Digital weighing scale (1 unit): Flat platform personal scale.
+
+## Surgical instruments
+
+- Surgical knife handle (1 piece): Reusable stainless steel scalpel handle.
+- Surgical blades (Box of 100): Sterile, single-use scalpel blades.
+- Surgical scissors (1 piece): Stainless steel operating scissors.
+- Artery forceps (1 piece): Locking haemostatic forceps.
+- Dissecting forceps (1 piece): Stainless steel thumb forceps.
+- Needle holder (1 piece): Locking holder for suture needles.
+- Kidney tray (1 piece): Stainless steel emesis basin.
+- Surgical suture (1 foil): Sterile suture with needle.
+
+## Gloves, masks and hygiene
+
+- Examination gloves (Box of 100): Disposable, single-use gloves.
+- Surgical face mask (Box of 50): 3-ply mask with ear loops.
+- N95 respirator mask (1 piece): Close-fitting particulate respirator.
+- Hand sanitizer (500 ml): Alcohol-based hand rub.
+
+## Injection and IV care
+
+- Disposable syringe (Box of 100): Sterile, single-use syringe.
+- IV cannula (1 piece): Sterile peripheral venous cannula.
+- IV infusion set (1 set): Drip chamber, tubing and flow regulator.
+
+## Dressings and first aid
+
+- Absorbent cotton (500 g roll): Cotton wool for cleaning and padding.
+- Gauze bandage (Pack of 12): Woven cotton gauze roll.
+- Surgical tape (1 roll): Adhesive tape for fixing dressings.
+- Crepe bandage (1 roll): Elastic support bandage.
+- First aid kit (1 kit): Basic kit for home, car or office.
+
+## Adult care
+
+- Adult diapers (Pack of 10): Absorbent disposable briefs, large.
+- Wet wipes (Pack of 80): Soft pre-moistened cleansing wipes.
+- Disposable underpads (Pack of 10): Absorbent bed protection sheets.
+- Urine collection bag (1 piece): Drainage bag with tubing.
+- Foley catheter (1 piece): Sterile balloon catheter.
+- Hot water bag (1 piece): Rubber bag for warm compress.
+- Air mattress with pump (1 set): Alternating pressure mattress.
+
+## Mobility and support
+
+- Folding wheelchair (1 unit): Steel frame with footrests.
+- Walker (1 piece): Lightweight height-adjustable frame.
+- Walking stick (1 piece): Support stick for steadier walking.
+- Crutches (1 pair): Height-adjustable pair.
+- Commode chair (1 unit): Chair with removable pan.
+- Knee support (1 piece): Supportive brace for the knee.
+- Cervical collar (1 piece): Neck support collar.
+
+## Respiratory care
+
+- Nebulizer (1 unit): Compressor nebulizer with mask.
+- Oxygen mask (1 piece): Face mask with tubing.
