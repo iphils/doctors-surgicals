@@ -21,5 +21,5 @@ When you replace a photo with your own, remove its credit.
 
 ## Custom domain
 
-At GoDaddy, add to vkpindustries.com: type `CNAME`, name `doctorsurgicals`, value `iphils.github.io`.
-Once it resolves, set the custom domain under the repo's Settings > Pages and tick "Enforce HTTPS".
+`CNAME` in this repo sets the address. The matching GoDaddy record on vkpindustries.com is
+type `CNAME`, name `doctorsurgicals`, value `iphils.github.io`. Keep both.
