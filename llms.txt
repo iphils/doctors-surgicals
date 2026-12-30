@@ -3,8 +3,8 @@
 > Doctors Surgicals is a surgical and medical supplies shop opposite Nadamel Church, Main Road, Tripunithura, Ernakulam, Kerala, India. It supplies clinics and homes with instruments, diagnostic devices, dressings, adult care and mobility products.
 
 - Address: Opposite Nadamel Church, Main Road, Tripunithura, Ernakulam, Kerala, India
-- Phone and WhatsApp: +91 91421 12001
-- How to order: add items to the list on the website and send it by WhatsApp (https://wa.me/919142112001). There is no online payment.
+- Phone and WhatsApp: +91 94466 12323
+- How to order: add items to the list on the website and send it by WhatsApp (https://wa.me/919446612323). There is no online payment.
 - Website: https://doctorsurgicals.vkpindustries.com/
 - Product data (JSON): https://doctorsurgicals.vkpindustries.com/data/products.json
 
